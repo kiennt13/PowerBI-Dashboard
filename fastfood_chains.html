@@ -23,14 +23,34 @@
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     }
 
+    .button-group {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin: 16px 0 24px;
+    }
+
     .btn {
       display: inline-block;
       padding: 10px 18px;
-      background-color: #0078d4;
-      color: #ffffff;
       text-decoration: none;
       border-radius: 6px;
       font-weight: 600;
+      font-size: 14px;
+    }
+
+    .btn-primary {
+      background-color: #0078d4;
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background-color: #1f2937;
+      color: #ffffff;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
     }
     
     .dashboard-container { position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
@@ -38,11 +58,14 @@
   </style>
 </head>
 <body>
+  
   <h1>Fasfood Chains Analysis</h1>
   <p>Executive wants to understand how the fastfood chains work and opportunity for the company - a green-product-oriented B2B e-commerce platform, to expand the customer base to this market. The dashboard answers "which market is attractive?" and "Which segment is attractive to the company?"</p>
-  
-  <h1>Dashboard</h1>
-  <p><a class="btn" href="data/Part 2 Visualization and Problem Solving.pbix" download>Download >PBIX File</a></p>
+
+  <div class="button-group">
+    <a class="btn btn-primary" href="your-file.pbix" download>Download .PBIX File</a>
+    <a class="btn btn-secondary" href="https://github.com" target="_blank" rel="noopener">View GitHub Repository</a>
+  </div>
   
   <h2>Who owns the market?</h2>
   <img src="data/Screenshot 2026-12-22 102559.png" alt="Page 1 Overview">
@@ -59,8 +82,14 @@
   <h2>Segmenting chains by business model</h2>
   <img src="data/Screenshot 2026-12-22 102646.png" alt="Page 5 Overview">
 
+  
   <h1>Sales Performance Dashboard</h1>
-  <p><a class="btn" href="data/eshopp.pbix" download>Download .PBIX File</a></p>
+  <p>General Dashboard for Executive to keep track of sales performance for various products and categories</p>
+  
+  <div class="button-group">
+    <a class="btn btn-primary" href="your-file.pbix" download>Download .PBIX File</a>
+    <a class="btn btn-secondary" href="https://github.com" target="_blank" rel="noopener">View GitHub Repository</a>
+  </div>
 
   <h2>CEO Dashboard</h2>
   <img src="data/Screenshot 2026-12-22 102019.png" alt="CEO Dashboard">
